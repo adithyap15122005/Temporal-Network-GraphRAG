@@ -4,3 +4,5 @@ networkx
 jupyter
 matplotlib
 scikit-learn
+neo4j
+python-dotenv
